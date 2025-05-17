@@ -1,6 +1,5 @@
 import json
 import os
-import pickle
 from collections import Counter, defaultdict
 
 import networkx as nx
@@ -10,6 +9,7 @@ from quantlaw.utils.files import ensure_exists, list_dir
 from legal_data_clustering.utils.config_handling import get_configs
 from legal_data_clustering.utils.config_parsing import filename_for_pp_config
 from legal_data_clustering.utils.graph_api import cluster_families
+import fickling
 
 
 def cd_cluster_evolution_graph_prepare(
@@ -76,7 +76,7 @@ def cd_cluster_evolution_graph(
             ),
             "rb",
         ) as f:
-            preprocessed_mappings = pickle.load(f)
+            preprocessed_mappings = fickling.load(f)
 
         counters_dict = get_cluster_law_names_counting_seqitems(
             preprocessed_mappings, clustering.communities
