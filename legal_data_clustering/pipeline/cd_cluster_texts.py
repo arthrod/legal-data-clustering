@@ -11,6 +11,7 @@ from legal_data_clustering.utils.config_handling import (
 )
 from legal_data_clustering.utils.config_parsing import filename_for_pp_config
 from legal_data_clustering.utils.graph_api import get_clustering_result
+import lxml.etree
 
 source_file_ext = ".json"
 
@@ -106,8 +107,8 @@ def get_community_text(
                 try:
 
                     loaded_file_tree = etree.parse(
-                        os.path.join(reference_parsed_folder, loaded_file_name)
-                    )
+                        os.path.join(reference_parsed_folder, loaded_file_name), 
+                    parser=lxml.etree.XMLParser(resolve_entities=False))
                     break
                 except OSError:
                     if reference_parsed_folder == reference_parsed_folders[-1]:
