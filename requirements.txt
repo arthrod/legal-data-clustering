@@ -71,5 +71,5 @@ tqdm==4.55.1
 typed-ast==1.4.2
 typing-extensions==3.7.4.3
 urllib3==1.26.2
-virtualenv==20.2.2
+virtualenv==20.36.1
 zipp==3.4.0
