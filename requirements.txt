@@ -43,7 +43,7 @@ numpy==1.20.0rc2
 omega-index-py3==0.3
 pandas==1.2.0
 pathspec==0.8.1
-Pillow==8.1.0
+Pillow==12.2.0
 pquality==0.0.7
 pre-commit==2.9.3
 PuLP==2.4
